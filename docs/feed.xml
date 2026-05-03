@@ -1,0 +1,957 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://cwoodall6.github.io/hf-papers-rss/feed.xml</id>
+  <title>Hugging Face Trending Papers</title>
+  <updated>2026-05-03T03:08:24.424395+00:00</updated>
+  <author>
+    <name>hf-papers-rss</name>
+  </author>
+  <link href="https://cwoodall6.github.io/hf-papers-rss/feed.xml" rel="self"/>
+  <link href="https://huggingface.co/papers/trending" rel="alternate"/>
+  <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <subtitle>Hourly snapshot of huggingface.co/papers/trending</subtitle>
+  <entry>
+    <id>https://huggingface.co/papers/2604.25917</id>
+    <title>[▲ 241] Recursive Multi-Agent Systems</title>
+    <updated>2026-04-28T00:00:00+00:00</updated>
+    <author>
+      <name>jiaruz2</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.25917"/>
+    <summary type="html">&lt;p&gt;Recursive or looped language models have recently emerged as a new scaling axis by iteratively refining the same model computation over latent states to deepen reasoning. We extend such scaling principle from a single model to multi-agent systems , and ask: Can agent collaboration itself be scaled through recursion? To this end, we introduce RecursiveMAS, a recursive multi-agent framework that casts the entire system as a unified latent-space recursive computation . RecursiveMAS connects heterogeneous agents as a collaboration loop through the lightweight RecursiveLink module , enabling in-distribution latent thoughts generation and cross-agent latent state transfer. To optimize our framework, we develop an inner-outer loop learning algorithm for iterative whole-system co-optimization through shared gradient-based credit assignment across recursion rounds. Theoretical analyses of runtime complexity and learning dynamics establish that RecursiveMAS is more efficient than standard text-based MAS and maintains stable gradients during recursive training. Empirically, we instantiate RecursiveMAS under 4 representative agent collaboration patterns and evaluate across 9 benchmarks spanning mathematics, science, medicine, search, and code generation. In comparison with advanced single/multi-agent and recursive computation baselines, RecursiveMAS consistently delivers an average accuracy improvement of 8.3%, together with 1.2times-2.4times end-to-end inference speedup , and 34.6%-75.6% token usage reduction . Code and Data are provided in https://recursivemas.github.io.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; jiaruz2, research4pan, lupantech, TTacooo, RecursiveMAS, Shirleyzhao, JasonChenn, techrabbit, Elphan, npzliekon, q-rz, FlippyDora&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 241&lt;/p&gt;</summary>
+    <published>2026-04-28T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2507.19457</id>
+    <title>[▲ 32] GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning</title>
+    <updated>2025-07-25T00:00:00+00:00</updated>
+    <author>
+      <name>Rishi Khare</name>
+    </author>
+    <link href="https://huggingface.co/papers/2507.19457"/>
+    <summary type="html">&lt;p&gt;Large language models (LLMs) are increasingly adapted to downstream tasks via reinforcement learning (RL) methods like Group Relative Policy Optimization ( GRPO ), which often require thousands of rollouts to learn new tasks. We argue
+that the interpretable nature of language can often provide a much richer
+learning medium for LLMs, compared with policy gradients derived from sparse,
+scalar rewards. To test this, we introduce GEPA ( Genetic-Pareto ), a prompt
+optimizer that thoroughly incorporates natural language reflection to learn
+high-level rules from trial and error. Given any AI system containing one or
+more LLM prompts, GEPA samples system-level trajectories (e.g., reasoning, tool
+calls, and tool outputs) and reflects on them in natural language to diagnose
+problems, propose and test prompt updates, and combine complementary lessons
+from the Pareto frontier of its own attempts. As a result of GEPA 's design, it
+can often turn even just a few rollouts into a large quality gain. Across four
+tasks, GEPA outperforms GRPO by 10% on average and by up to 20%, while using up
+to 35x fewer rollouts. GEPA also outperforms the leading prompt optimizer ,
+MIPROv2, by over 10% across two LLMs, and demonstrates promising results as an
+inference-time search strategy for code optimization .&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Rishi Khare, Noah Ziems, Dilara Soylu, Shangyin Tan, LakshyAAAgrawal&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 32&lt;/p&gt;</summary>
+    <published>2025-07-25T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2507.03009</id>
+    <title>[▲ 1] PDFMathTranslate: Scientific Document Translation Preserving Layouts</title>
+    <updated>2025-07-02T00:00:00+00:00</updated>
+    <author>
+      <name>Xiangyao Ma</name>
+    </author>
+    <link href="https://huggingface.co/papers/2507.03009"/>
+    <summary type="html">&lt;p&gt;Language barriers in scientific documents hinder the diffusion and development of science and technologies. However, prior efforts in translating such documents largely overlooked the information in layouts. To bridge the gap, we introduce PDFMathTranslate, the world's first open-source software for translating scientific documents while preserving layouts. Leveraging the most recent advances in large language models and precise layout detection , we contribute to the community with key improvements in precision, flexibility, and efficiency. The work has been open-sourced at https://github.com/byaidu/pdfmathtranslate with more than 222k downloads.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Xiangyao Ma, Zhikuang Xin, Chang Chu, Rongxin Ouyang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 1&lt;/p&gt;</summary>
+    <published>2025-07-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.27085</id>
+    <title>[▲ 30] Efficient Training on Multiple Consumer GPUs with RoundPipe</title>
+    <updated>2026-04-29T00:00:00+00:00</updated>
+    <author>
+      <name>Jiwu Shu</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.27085"/>
+    <summary type="html">&lt;p&gt;Fine-tuning Large Language Models (LLMs) on consumer-grade GPUs is highly cost-effective, yet constrained by limited GPU memory and slow PCIe interconnects. Pipeline parallelism combined with CPU offloading mitigates these hardware bottlenecks by reducing communication overhead. However, existing PP schedules suffer from an inherent limitation termed the weight binding issue . Binding uneven model stages (e.g., the LM head is large) to GPUs limits the pipeline's throughput to that of the GPU with the heaviest load, leading to severe pipeline bubbles .
+  In this paper, we propose RoundPipe , a novel pipeline schedule that breaks the weight binding constraint on consumer GPU servers. RoundPipe treats GPUs as a pool of stateless execution workers and dynamically dispatches computation stages across devices in a round-robin manner, achieving a near-zero-bubble pipeline. To ensure training correctness and system efficiency, RoundPipe integrates a priority-aware transfer scheduling engine, a fine-grained distributed event-based synchronization protocol, and an automated layer partitioning algorithm. Evaluations on an 8times RTX 4090 server demonstrate that RoundPipe achieves 1.48--2.16times speedups over state-of-the-art baselines when fine-tuning 1.7B to 32B models. Remarkably, RoundPipe enables LoRA fine-tuning of the Qwen3-235B model with 31K sequence length on a single server. RoundPipe is publicly available as an open-source Python library with comprehensive documentation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Jiwu Shu, Youyou Lu, Huichuan Zheng, Shiwei Gao, Yibin Luo&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 30&lt;/p&gt;</summary>
+    <published>2026-04-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2508.04660</id>
+    <title>[▲ 3] Multi-module GRPO: Composing Policy Gradients and Prompt Optimization
+  for Language Model Programs</title>
+    <updated>2025-08-06T00:00:00+00:00</updated>
+    <author>
+      <name>Liheng Lai</name>
+    </author>
+    <link href="https://huggingface.co/papers/2508.04660"/>
+    <summary type="html">&lt;p&gt;Group Relative Policy Optimization ( GRPO ) has proven to be an effective tool
+for post-training language models (LMs). However, AI systems are increasingly
+expressed as modular programs that mix together multiple LM calls with distinct prompt templates and other tools, and it is not clear how best to leverage GRPO to improve these systems. We begin to address this challenge by defining mmGRPO , a simple multi-module generalization of GRPO that groups LM calls by
+module across rollouts and handles variable-length and interrupted
+trajectories. We find that mmGRPO , composed with automatic prompt optimization ,
+improves accuracy by 11% on average across classification , many-hop search , and privacy-preserving delegation tasks against the post-trained LM, and by 5%
+against prompt optimization on its own. We open-source mmGRPO in DSPy as the dspy.GRPO optimizer .&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Liheng Lai, Isaac Miller, Lakshya A Agrawal, Dilara Soylu, Noah Ziems&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 3&lt;/p&gt;</summary>
+    <published>2025-08-06T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.23775</id>
+    <title>[▲ 44] Vision-Language-Action Safety: Threats, Challenges, Evaluations, and Mechanisms</title>
+    <updated>2026-04-26T00:00:00+00:00</updated>
+    <author>
+      <name>Bojun Zou</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.23775"/>
+    <summary type="html">&lt;p&gt;Vision-Language-Action (VLA) models are emerging as a unified substrate for embodied intelligence . This shift raises a new class of safety challenges, stemming from the embodied nature of VLA systems, including irreversible physical consequences, a multimodal attack surface across vision, language, and state, real-time latency constraints on defense, error propagation over long-horizon trajectories, and vulnerabilities in the data supply chain. Yet the literature remains fragmented across robotic learning, adversarial machine learning, AI alignment, and autonomous systems safety. This survey provides a unified and up-to-date overview of safety in Vision-Language-Action models . We organize the field along two parallel timing axes, attack timing (training-time vs. inference-time and defense timing (training-time vs. inference-time, linking each class of threat to the stage at which it can be mitigated. We first define the scope of VLA safety, distinguishing it from text-only LLM safety and classical robotic safety, and review the foundations of VLA models, including architectures, training paradigms, and inference mechanisms. We then examine the literature through four lenses: Attacks, Defenses, Evaluation, and Deployment. We survey training-time threats such as data poisoning and backdoors , as well as inference-time attacks including adversarial patches , cross-modal perturbations , semantic jailbreaks , and freezing attacks . We review training-time and runtime defenses, analyze existing benchmarks and metrics, and discuss safety challenges across six deployment domains. Finally, we highlight key open problems, including certified robustness for embodied trajectories, physically realizable defenses, safety-aware training , unified runtime safety architectures , and standardized evaluation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Bojun Zou, Ruhao Liu, Weiqi Huang, Bo Yin, Qi Li&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 44&lt;/p&gt;</summary>
+    <published>2026-04-26T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2507.03724</id>
+    <title>[▲ 167] MemOS: A Memory OS for AI System</title>
+    <updated>2025-07-04T00:00:00+00:00</updated>
+    <author>
+      <name>Duguce</name>
+    </author>
+    <link href="https://huggingface.co/papers/2507.03724"/>
+    <summary type="html">&lt;p&gt;Large Language Models (LLMs) have become an essential infrastructure for Artificial General Intelligence (AGI), yet their lack of well-defined memory
+management systems hinders the development of long-context reasoning , continual
+personalization, and knowledge consistency .Existing models mainly rely on
+static parameters and short-lived contextual states, limiting their ability to
+track user preferences or update knowledge over extended periods.While Retrieval-Augmented Generation (RAG) introduces external knowledge in plain
+text, it remains a stateless workaround without lifecycle control or
+integration with persistent representations.Recent work has modeled the
+training and inference cost of LLMs from a memory hierarchy perspective,
+showing that introducing an explicit memory layer between parameter memory and
+external retrieval can substantially reduce these costs by externalizing
+specific knowledge. Beyond computational efficiency , LLMs face broader
+challenges arising from how information is distributed over time and context,
+requiring systems capable of managing heterogeneous knowledge spanning
+different temporal scales and sources. To address this challenge, we propose MemOS , a memory operating system that treats memory as a manageable system
+resource. It unifies the representation, scheduling, and evolution of
+plaintext, activation-based, and parameter-level memories, enabling
+cost-efficient storage and retrieval. As the basic unit, a MemCube encapsulates
+both memory content and metadata such as provenance and versioning . MemCube s
+can be composed, migrated, and fused over time, enabling flexible transitions
+between memory types and bridging retrieval with parameter-based learning . MemOS establishes a memory-centric system framework that brings
+controllability, plasticity, and evolvability to LLMs, laying the foundation
+for continual learning and personalized modeling .&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Duguce, siminniu, UglyToilet, xisungod, Ki-Seki&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 167&lt;/p&gt;</summary>
+    <published>2025-07-04T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2510.18234</id>
+    <title>[▲ 93] DeepSeek-OCR: Contexts Optical Compression</title>
+    <updated>2025-10-21T00:00:00+00:00</updated>
+    <author>
+      <name>Presidentlin</name>
+    </author>
+    <link href="https://huggingface.co/papers/2510.18234"/>
+    <summary type="html">&lt;p&gt;We present DeepSeek-OCR as an initial investigation into the feasibility of
+compressing long contexts via optical 2D mapping . DeepSeek-OCR consists of two
+components: DeepEncoder and DeepSeek3B-MoE-A570M as the decoder. Specifically, DeepEncoder serves as the core engine, designed to maintain low activations
+under high-resolution input while achieving high compression ratio s to ensure
+an optimal and manageable number of vision tokens . Experiments show that when
+the number of text tokens is within 10 times that of vision tokens (i.e., a compression ratio &amp;lt; 10x), the model can achieve decoding (OCR) precision of
+97%. Even at a compression ratio of 20x, the OCR accuracy still remains at
+about 60%. This shows considerable promise for research areas such as
+historical long-context compression and memory forgetting mechanisms in LLMs .
+Beyond this, DeepSeek-OCR also demonstrates high practical value. On OmniDocBench , it surpasses GOT-OCR2.0 (256 tokens/page) using only 100 vision
+tokens, and outperforms MinerU2.0 (6000+ tokens per page on average) while
+utilizing fewer than 800 vision tokens . In production, DeepSeek-OCR can
+generate training data for LLMs / VLMs at a scale of 200k+ pages per day (a
+single A100-40G). Codes and model weights are publicly accessible at
+http://github.com/deepseek-ai/ DeepSeek-OCR .&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Presidentlin, neuraloverflow, ghy0324, jlia904, SungIk, a-F1, shuaishuaicdp, ahmadyan-meta, BK-Lee, Makrrr, taesiri, vinowan&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 93&lt;/p&gt;</summary>
+    <published>2025-10-21T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2407.17789</id>
+    <title>[▲ 41] Very Large-Scale Multi-Agent Simulation in AgentScope</title>
+    <updated>2024-07-25T00:00:00+00:00</updated>
+    <author>
+      <name>Yuexiang Xie</name>
+    </author>
+    <link href="https://huggingface.co/papers/2407.17789"/>
+    <summary type="html">&lt;p&gt;Recent advances in large language models (LLMs) have opened new avenues for
+applying multi-agent systems in very large-scale simulations. However, there
+remain several challenges when conducting multi-agent simulations with existing
+platforms, such as limited scalability and low efficiency, unsatisfied agent
+diversity, and effort-intensive management processes. To address these
+challenges, we develop several new features and components for AgentScope, a
+user-friendly multi-agent platform , enhancing its convenience and flexibility
+for supporting very large-scale multi-agent simulations. Specifically, we
+propose an actor-based distributed mechanism as the underlying technological
+infrastructure towards great scalability and high efficiency, and provide
+flexible environment support for simulating various real-world scenarios, which
+enables parallel execution of multiple agents, centralized workflow
+orchestration, and both inter-agent and agent-environment interactions among
+agents. Moreover, we integrate an easy-to-use configurable tool and an automatic background generation pipeline in AgentScope, simplifying the process
+of creating agents with diverse yet detailed background settings. Last but not
+least, we provide a web-based interface for conveniently monitoring and
+managing a large number of agents that might deploy across multiple devices. We
+conduct a comprehensive simulation to demonstrate the effectiveness of the
+proposed enhancements in AgentScope, and provide detailed observations and
+discussions to highlight the great potential of applying multi-agent systems in
+large-scale simulations. The source code is released on GitHub at
+https://github.com/modelscope/agentscope to inspire further research and
+development in large-scale multi-agent simulations.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yuexiang Xie, Jingren, jrwen, DavdGao, panxuchen&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 41&lt;/p&gt;</summary>
+    <published>2024-07-25T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.08377</id>
+    <title>[▲ 288] SkillClaw: Let Skills Evolve Collectively with Agentic Evolver</title>
+    <updated>2026-04-09T00:00:00+00:00</updated>
+    <author>
+      <name>Yong Wang</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.08377"/>
+    <summary type="html">&lt;p&gt;Large language model (LLM) agents such as OpenClaw rely on reusable skills to perform complex tasks, yet these skills remain largely static after deployment. As a result, similar workflows, tool usage patterns, and failure modes are repeatedly rediscovered across users, preventing the system from improving with experience. While interactions from different users provide complementary signals about when a skill works or fails, existing systems lack a mechanism to convert such heterogeneous experiences into reliable skill updates. To address these issues, we present SkillClaw, a framework for collective skill evolution in multi-user agent ecosystems , which treats cross-user and over-time interactions as the primary signal for improving skills. SkillClaw continuously aggregates trajectories generated during use and processes them with an autonomous evolver , which identifies recurring behavioral patterns and translates them into updates to the skill set by refining existing skills or extending them with new capabilities. The resulting skills are maintained in a shared repository and synchronized across users, allowing improvements discovered in one context to propagate system-wide while requiring no additional effort from users. By integrating multi-user experience into ongoing skill updates, SkillClaw enables cross-user knowledge transfer and cumulative capability improvement , and experiments on WildClawBench show that limited interaction and feedback, it significantly improves the performance of Qwen3-Max in real-world agent scenarios.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yong Wang, Xucong Wang, Shidong Yang, Ziyu Ma, Yux1ang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 288&lt;/p&gt;</summary>
+    <published>2026-04-09T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.22748</id>
+    <title>[▲ 219] Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond</title>
+    <updated>2026-04-24T00:00:00+00:00</updated>
+    <author>
+      <name>tuteng0915</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.22748"/>
+    <summary type="html">&lt;p&gt;As AI systems move from generating text to accomplishing goals through sustained interaction, the ability to model environment dynamics becomes a central bottleneck. Agents that manipulate objects, navigate software, coordinate with others, or design experiments require predictive environment models , yet the term world model carries different meanings across research communities. We introduce a "levels x laws" taxonomy organized along two axes. The first defines three capability levels: L1 Predictor , which learns one-step local transition operators; L2 Simulator , which composes them into multi-step, action-conditioned rollouts that respect domain laws ; and L3 Evolver , which autonomously revises its own model when predictions fail against new evidence. The second identifies four governing-law regimes: physical, digital, social, and scientific. These regimes determine what constraints a world model must satisfy and where it is most likely to fail. Using this framework, we synthesize over 400 works and summarize more than 100 representative systems spanning model-based reinforcement learning , video generation , web and GUI agents , multi-agent social simulation , and AI-driven scientific discovery . We analyze methods, failure modes , and evaluation practices across level-regime pairs, propose decision-centric evaluation principles and a minimal reproducible evaluation package, and outline architectural guidance , open problems , and governance challenges . The resulting roadmap connects previously isolated communities and charts a path from passive next-step prediction toward world model s that can simulate, and ultimately reshape, the environments in which agents operate.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; tuteng0915, ldkong, KevinQHLin, magicgh, TruemanV5&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 219&lt;/p&gt;</summary>
+    <published>2026-04-24T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2508.16279</id>
+    <title>[▲ 61] AgentScope 1.0: A Developer-Centric Framework for Building Agentic
+  Applications</title>
+    <updated>2025-08-22T00:00:00+00:00</updated>
+    <author>
+      <name>Zitao Li</name>
+    </author>
+    <link href="https://huggingface.co/papers/2508.16279"/>
+    <summary type="html">&lt;p&gt;Driven by rapid advancements of Large Language Models ( LLMs ), agents are
+empowered to combine intrinsic knowledge with dynamic tool use, greatly
+enhancing their capacity to address real-world tasks. In line with such an
+evolution, AgentScope introduces major improvements in a new version (1.0),
+towards comprehensively supporting flexible and efficient tool-based
+agent-environment interactions for building agentic applications. Specifically,
+we abstract foundational components essential for agentic applications and
+provide unified interfaces and extensible modules, enabling developers to
+easily leverage the latest progress, such as new models and MCPs. Furthermore,
+we ground agent behaviors in the ReAct paradigm and offer advanced agent-level
+infrastructure based on a systematic asynchronous design , which enriches both
+human-agent and agent-agent interaction patterns while improving execution
+efficiency. Building on this foundation, we integrate several built-in agents tailored to specific practical scenarios. AgentScope also includes robust
+engineering support for developer-friendly experiences. We provide a scalable
+evaluation module with a visual studio interface , making the development of
+long-trajectory agentic applications more manageable and easier to trace. In
+addition, AgentScope offers a runtime sandbox to ensure safe agent execution
+and facilitates rapid deployment in production environments. With these
+enhancements, AgentScope provides a practical foundation for building scalable,
+adaptive, and effective agentic applications.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Zitao Li, Dawei Gao, Listen0425, qbc, rayrayray&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 61&lt;/p&gt;</summary>
+    <published>2025-08-22T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2512.10971</id>
+    <title>[▲ 4] AI-Trader: Benchmarking Autonomous Agents in Real-Time Financial Markets</title>
+    <updated>2025-12-01T00:00:00+00:00</updated>
+    <author>
+      <name>Yuxuan Chen</name>
+    </author>
+    <link href="https://huggingface.co/papers/2512.10971"/>
+    <summary type="html">&lt;p&gt;Large Language Models (LLMs) have demonstrated remarkable potential as autonomous agents , approaching human-expert performance through advanced reasoning and tool orchestration. However, decision-making in fully dynamic and live environments remains highly challenging, requiring real-time information integration and adaptive responses. While existing efforts have explored live evaluation mechanisms in structured tasks, a critical gap remains in systematic benchmarking for real-world applications, particularly in finance where stringent requirements exist for live strategic responsiveness. To address this gap, we introduce AI-Trader, the first fully-automated, live, and data-uncontaminated evaluation benchmark for LLM agents in financial decision-making . AI-Trader spans three major financial markets: U.S. stocks, A-shares, and cryptocurrencies, with multiple trading granularities to simulate live financial environments. Our benchmark implements a revolutionary fully autonomous minimal information paradigm where agents receive only essential context and must independently search, verify, and synthesize live market information without human intervention. We evaluate six mainstream LLMs across three markets and multiple trading frequencies. Our analysis reveals striking findings: general intelligence does not automatically translate to effective trading capability, with most agents exhibiting poor returns and weak risk management . We demonstrate that risk control capability determines cross-market robustness, and that AI trading strategies achieve excess returns more readily in highly liquid markets than policy-driven environments. These findings expose critical limitations in current autonomous agents and provide clear directions for future improvements. The code and evaluation data are open-sourced to foster community research: https://github.com/HKUDS/AI-Trader.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yuxuan Chen, Yangqin Jiang, Yuhao Yang, amstrongzyf, T1anyu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 4&lt;/p&gt;</summary>
+    <published>2025-12-01T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2502.11880</id>
+    <title>[▲ 18] Bitnet.cpp: Efficient Edge Inference for Ternary LLMs</title>
+    <updated>2025-02-17T00:00:00+00:00</updated>
+    <author>
+      <name>Shijie Cao</name>
+    </author>
+    <link href="https://huggingface.co/papers/2502.11880"/>
+    <summary type="html">&lt;p&gt;The advent of 1-bit large language models (LLMs), led by BitNet b1.58 , has
+spurred interest in ternary LLMs . Despite this, research and practical
+applications focusing on efficient edge inference for ternary LLMs remain
+scarce. To bridge this gap, we introduce Bitnet.cpp , an inference system
+optimized for BitNet b1.58 and ternary LLMs . Given that mixed-precision matrix
+multiplication (mpGEMM) constitutes the bulk of inference time in ternary LLMs , Bitnet.cpp incorporates a novel mpGEMM library to facilitate
+sub-2-bits-per-weight, efficient and lossless inference. The library features
+two core solutions: Ternary Lookup Table (TL), which addresses spatial
+inefficiencies of previous bit-wise methods, and Int2 with a Scale (I2_S),
+which ensures lossless edge inference, both enabling high-speed inference. Our
+experiments show that Bitnet.cpp achieves up to a 6.25x increase in speed over
+full-precision baselines and up to 2.32x over low-bit baselines, setting new
+benchmarks in the field. Additionally, we expand TL to element-wise lookup
+table (ELUT) for low-bit LLMs in the appendix, presenting both theoretical and
+empirical evidence of its considerable potential. Bitnet.cpp is publicly
+available at https://github.com/microsoft/BitNet/tree/paper , offering a
+sophisticated solution for the efficient and practical deployment of edge LLMs.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Shijie Cao, Ting Song, Hansong Zhou, Jinheng Wang, hongyuw&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 18&lt;/p&gt;</summary>
+    <published>2025-02-17T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.14228</id>
+    <title>[▲ 25] Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems</title>
+    <updated>2026-04-14T00:00:00+00:00</updated>
+    <author>
+      <name>Zhiqiang Shen</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.14228"/>
+    <summary type="html">&lt;p&gt;Claude Code is an agentic coding tool that can run shell commands , edit files, and call external services on behalf of the user. This study describes its comprehensive architecture by analyzing the publicly available TypeScript source code and further comparing it with OpenClaw , an independent open-source AI agent system that answers many of the same design questions from a different deployment context. Our analysis identifies five human values, philosophies, and needs that motivate the architecture ( human decision authority , safety and security , reliable execution , capability amplification , and contextual adaptability ) and traces them through thirteen design principles to specific implementation choices. The core of the system is a simple while-loop that calls the model, runs tools, and repeats. Most of the code, however, lives in the systems around this loop: a permission system with seven modes and an ML-based classifier , a five-layer compaction pipeline for context management , four extensibility mechanisms ( MCP , plugins , skills , and hooks ), a subagent delegation mechanism with worktree isolation , and append-oriented session storage . A comparison with OpenClaw , a multi-channel personal assistant gateway , shows that the same recurring design questions produce different architectural answers when the deployment context changes: from per-action safety classification to perimeter-level access control, from a single CLI loop to an embedded runtime within a gateway control plane , and from context-window extensions to gateway-wide capability registration . We finally identify six open design directions for future agent systems, grounded in recent empirical, architectural, and policy literature.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Zhiqiang Shen, Xinyi Shang, Xiaohan Zhao, Jiacheng Liu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 25&lt;/p&gt;</summary>
+    <published>2026-04-14T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.20796</id>
+    <title>[▲ 238] LLaDA2.0-Uni: Unifying Multimodal Understanding and Generation with Diffusion Large Language Model</title>
+    <updated>2026-04-22T00:00:00+00:00</updated>
+    <author>
+      <name>HaoxingChen</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.20796"/>
+    <summary type="html">&lt;p&gt;We present LLaDA2.0-Uni, a unified discrete diffusion large language model (dLLM) that supports multimodal understanding and generation within a natively integrated framework. Its architecture combines a fully semantic discrete tokenizer , a MoE-based dLLM backbone, and a diffusion decoder . By discretizing continuous visual inputs via SigLIP-VQ , the model enables block-level masked diffusion for both text and vision inputs within the backbone, while the decoder reconstructs visual tokens into high-fidelity images. Inference efficiency is enhanced beyond parallel decoding through prefix-aware optimizations in the backbone and few-step distillation in the decoder. Supported by carefully curated large-scale data and a tailored multi-stage training pipeline , LLaDA2.0-Uni matches specialized VLMs in multimodal understanding while delivering strong performance in image generation and editing. Its native support for interleaved generation and reasoning establishes a promising and scalable paradigm for next-generation unified foundation models. Codes and models are available at https://github.com/inclusionAI/LLaDA2.0-Uni.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; HaoxingChen, zhangxgu, lccurious, David-huang, kenshinn, Haibin428, utdawn, demolei, YiDuo1999, Ursulalala, whj363636, StormyX&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 238&lt;/p&gt;</summary>
+    <published>2026-04-22T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2603.19312</id>
+    <title>[▲ 36] LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels</title>
+    <updated>2026-03-13T00:00:00+00:00</updated>
+    <author>
+      <name>akhaliq</name>
+    </author>
+    <link href="https://huggingface.co/papers/2603.19312"/>
+    <summary type="html">&lt;p&gt;Joint Embedding Predictive Architectures (JEPAs) offer a compelling framework for learning world models in compact latent space s, yet existing methods remain fragile, relying on complex multi-term losses, exponential moving averages, pre-trained encoders, or auxiliary supervision to avoid representation collapse . In this work, we introduce LeWorldModel (LeWM), the first JEPA that trains stably end-to-end from raw pixels using only two loss terms: a next-embedding prediction loss and a regularizer enforcing Gaussian-distributed latent embeddings . This reduces tunable loss hyperparameters from six to one compared to the only existing end-to-end alternative. With ~15M parameters trainable on a single GPU in a few hours, LeWM plans up to 48x faster than foundation-model-based world models while remaining competitive across diverse 2D and 3D control tasks. Beyond control, we show that LeWM's latent space encodes meaningful physical structure through probing of physical quantities. Surprise evaluation confirms that the model reliably detects physically implausible events.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; akhaliq, Alrightlone, shaobaij, SirMadam, mishig, lucasmaes, lengends, darklinux, petrikoeur, Ujjwal-Tyagi, victor, lucrbrtv&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 36&lt;/p&gt;</summary>
+    <published>2026-03-13T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2502.06855</id>
+    <title>[▲ 18] Self-Supervised Prompt Optimization</title>
+    <updated>2025-02-07T00:00:00+00:00</updated>
+    <author>
+      <name>alexanderwu</name>
+    </author>
+    <link href="https://huggingface.co/papers/2502.06855"/>
+    <summary type="html">&lt;p&gt;Well-designed prompts are crucial for enhancing Large language models' ( LLMs )
+reasoning capabilities while aligning their outputs with task requirements
+across diverse domains. However, manually designed prompts require expertise
+and iterative experimentation. While existing prompt optimization methods aim
+to automate this process, they rely heavily on external references such as
+ground truth or by humans, limiting their applicability in real-world scenarios
+where such data is unavailable or costly to obtain. To address this, we propose Self-Supervised Prompt Optimization (SPO) , a cost-efficient framework that
+discovers effective prompts for both closed and open-ended tasks without
+requiring external reference. Motivated by the observations that prompt quality manifests directly in LLM outputs and LLMs can effectively assess adherence to
+task requirements, we derive evaluation and optimization signals purely from
+output comparisons. Specifically, SPO selects superior prompts through pairwise
+output comparisons evaluated by an LLM evaluator , followed by an LLM optimizer that aligns outputs with task requirements. Extensive experiments demonstrate
+that SPO outperforms state-of-the-art prompt optimization methods, achieving
+comparable or superior results with significantly lower costs (e.g., 1.1% to
+5.6% of existing methods) and fewer samples (e.g., three samples). The code is
+available at https://github.com/geekan/MetaGPT.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; alexanderwu, leavendough, MoshiQAQ, didiforhugface, XiangJinYu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 18&lt;/p&gt;</summary>
+    <published>2025-02-07T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2601.03233</id>
+    <title>[▲ 177] LTX-2: Efficient Joint Audio-Visual Foundation Model</title>
+    <updated>2026-01-06T00:00:00+00:00</updated>
+    <author>
+      <name>kvochko</name>
+    </author>
+    <link href="https://huggingface.co/papers/2601.03233"/>
+    <summary type="html">&lt;p&gt;Recent text-to-video diffusion models can generate compelling video sequences, yet they remain silent -- missing the semantic, emotional, and atmospheric cues that audio provides. We introduce LTX-2, an open-source foundational model capable of generating high-quality, temporally synchronized audiovisual content in a unified manner. LTX-2 consists of an asymmetric dual-stream transformer with a 14B-parameter video stream and a 5B-parameter audio stream, coupled through bidirectional audio-video cross-attention layers with temporal positional embeddings and cross-modality AdaLN for shared timestep conditioning. This architecture enables efficient training and inference of a unified audiovisual model while allocating more capacity for video generation than audio generation. We employ a multilingual text encoder for broader prompt understanding and introduce a modality-aware classifier-free guidance (modality-CFG) mechanism for improved audiovisual alignment and controllability. Beyond generating speech, LTX-2 produces rich, coherent audio tracks that follow the characters, environment, style, and emotion of each scene -- complete with natural background and foley elements. In our evaluations, the model achieves state-of-the-art audiovisual quality and prompt adherence among open-source systems, while delivering results comparable to proprietary models at a fraction of their computational cost and inference time. All model weights and code are publicly released.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; kvochko, jacobitterman, nisan, benibraz, yoavhacohen&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 177&lt;/p&gt;</summary>
+    <published>2026-01-06T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2403.13372</id>
+    <title>[▲ 183] LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models</title>
+    <updated>2024-03-20T00:00:00+00:00</updated>
+    <author>
+      <name>Zheyan Luo</name>
+    </author>
+    <link href="https://huggingface.co/papers/2403.13372"/>
+    <summary type="html">&lt;p&gt;Efficient fine-tuning is vital for adapting large language models (LLMs) to
+downstream tasks. However, it requires non-trivial efforts to implement these
+methods on different models. We present LlamaFactory , a unified framework that
+integrates a suite of cutting-edge efficient training methods. It allows users
+to flexibly customize the fine-tuning of 100+ LLMs without the need for coding
+through the built-in web UI LlamaBoard . We empirically validate the efficiency
+and effectiveness of our framework on language modeling and text generation tasks. It has been released at https://github.com/hiyouga/ LLaMA -Factory and
+already received over 13,000 stars and 1,600 forks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Zheyan Luo, Richong Zhang, CoolColoury, OnlyAR, hiyouga&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 183&lt;/p&gt;</summary>
+    <published>2024-03-20T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2512.24601</id>
+    <title>[▲ 96] Recursive Language Models</title>
+    <updated>2025-12-31T00:00:00+00:00</updated>
+    <author>
+      <name>shaobaij</name>
+    </author>
+    <link href="https://huggingface.co/papers/2512.24601"/>
+    <summary type="html">&lt;p&gt;W e s t u d y a l l o w i n g l a r g e l a n g u a g e m o d e l s ( L L M s ) t o p r o c e s s a r b i t r a r i l y l o n g p r o m p t s t h r o u g h t h e l e n s o f i n f e r e n c e - t i m e s c a l i n g . W e p r o p o s e R e c u r s i v e L a n g u a g e M o d e l s ( R L M s ) , a g e n e r a l i n f e r e n c e s t r a t e g y t h a t t r e a t s l o n g p r o m p t s a s p a r t o f a n e x t e r n a l e n v i r o n m e n t a n d a l l o w s t h e L L M t o p r o g r a m m a t i c a l l y e x a m i n e , d e c o m p o s e , a n d r e c u r s i v e l y c a l l i t s e l f o v e r s n i p p e t s o f t h e p r o m p t . W e f i n d t h a t R L M s s u c c e s s f u l l y h a n d l e i n p u t s u p t o t w o o r d e r s o f m a g n i t u d e b e y o n d m o d e l c o n t e x t w i n d o w s a n d , e v e n f o r s h o r t e r p r o m p t s , d r a m a t i c a l l y o u t p e r f o r m t h e q u a l i t y o f b a s e L L M s a n d c o m m o n l o n g - c o n t e x t s c a f f o l d s a c r o s s f o u r d i v e r s e l o n g - c o n t e x t t a s k s , w h i l e h a v i n g c o m p a r a b l e ( o r c h e a p e r ) c o s t p e r q u e r y .&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; shaobaij, rajkumarrawal, elchulito89, SSamDav, Reinforcement4All, cppowboy, M0nteCarl0, shivr, ChengsongHuang, a1zhang, Umamahesh-J, maxnumbers&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 96&lt;/p&gt;</summary>
+    <published>2025-12-31T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.21681</id>
+    <title>[▲ 18] Sapiens2</title>
+    <updated>2026-04-23T00:00:00+00:00</updated>
+    <author>
+      <name>Chroma111</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.21681"/>
+    <summary type="html">&lt;p&gt;We present Sapiens2, a model family of high-resolution transformers for human-centric vision focused on generalization, versatility, and high-fidelity outputs. Our model sizes range from 0.4 to 5 billion parameters, with native 1K resolution and hierarchical variants that support 4K. Sapiens2 substantially improves over its predecessor in both pretraining and post-training. First, to learn features that capture low-level details (for dense prediction ) and high-level semantics (for zero-shot or few-label settings ), we combine masked image reconstruction with self-distilled contrastive objectives . Our evaluations show that this unified pretraining objective is better suited for a wider range of downstream tasks. Second, along the data axis, we pretrain on a curated dataset of 1 billion high-quality human images and improve the quality and quantity of task annotations. Third, architecturally, we incorporate advances from frontier models that enable longer training schedules with improved stability. Our 4K models adopt windowed attention to reason over longer spatial context and are pretrained with 2K output resolution. Sapiens2 sets a new state-of-the-art and improves over the first generation on pose (+4 mAP), body-part segmentation (+24.3 mIoU), normal estimation (45.6% lower angular error) and extends to new tasks such as pointmap and albedo estimation . Code: https://github.com/facebookresearch/sapiens2&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Chroma111, urroxyz, eoskin, paulomouraj, youngermax, asisp, rawalkhirodkar, hojie11, sikang99, Tommy930, hbkang, plywood1643&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 18&lt;/p&gt;</summary>
+    <published>2026-04-23T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2501.13956</id>
+    <title>[▲ 10] Zep: A Temporal Knowledge Graph Architecture for Agent Memory</title>
+    <updated>2025-01-20T00:00:00+00:00</updated>
+    <author>
+      <name>Jack Ryan</name>
+    </author>
+    <link href="https://huggingface.co/papers/2501.13956"/>
+    <summary type="html">&lt;p&gt;We introduce Zep, a novel memory layer service for AI agents that outperforms
+the current state-of-the-art system, MemGPT , in the Deep Memory Retrieval (DMR) benchmark. Additionally, Zep excels in more comprehensive and challenging
+evaluations than DMR that better reflect real-world enterprise use cases. While
+existing retrieval-augmented generation (RAG) frameworks for large language
+model (LLM)-based agents are limited to static document retrieval, enterprise
+applications demand dynamic knowledge integration from diverse sources
+including ongoing conversations and business data. Zep addresses this
+fundamental limitation through its core component Graphiti -- a temporally-aware knowledge graph engine that dynamically synthesizes both unstructured conversational data and structured business data while maintaining
+historical relationships. In the DMR benchmark, which the MemGPT team
+established as their primary evaluation metric, Zep demonstrates superior
+performance (94.8% vs 93.4%). Beyond DMR, Zep's capabilities are further
+validated through the more challenging LongMemEval benchmark, which better
+reflects enterprise use cases through complex temporal reasoning tasks. In this
+evaluation, Zep achieves substantial results with accuracy improvements of up
+to 18.5% while simultaneously reducing response latency by 90% compared to
+baseline implementations. These results are particularly pronounced in
+enterprise-critical tasks such as cross-session information synthesis and long-term context maintenance , demonstrating Zep's effectiveness for deployment
+in real-world applications.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Jack Ryan, Travis Beauvais, Preston Rasmussen, danielchalef, paulzep&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 10&lt;/p&gt;</summary>
+    <published>2025-01-20T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2410.17799</id>
+    <title>[▲ 12] OmniFlatten: An End-to-end GPT Model for Seamless Voice Conversation</title>
+    <updated>2024-10-23T00:00:00+00:00</updated>
+    <author>
+      <name>Wen Wang</name>
+    </author>
+    <link href="https://huggingface.co/papers/2410.17799"/>
+    <summary type="html">&lt;p&gt;Full-duplex spoken dialogue systems significantly advance over traditional
+turn-based dialogue systems, as they allow simultaneous bidirectional
+communication, closely mirroring human-human interactions. However, achieving
+low latency and natural interactions in full-duplex dialogue systems remains a
+significant challenge, especially considering human conversation dynamics such
+as interruptions, backchannels, and overlapping speech. In this paper, we
+introduce a novel End-to-End GPT-based model OmniFlatten for full-duplex
+conversation, capable of effectively modeling the complex behaviors inherent to
+natural conversations with low latency. To achieve full-duplex communication
+capabilities, we propose a multi-stage post-training scheme that progressively
+adapts a text-based large language model (LLM) backbone into a speech-text
+dialogue LLM, capable of generating text and speech in real time, without
+modifying the architecture of the backbone LLM. The training process comprises
+three stages: modality alignment , half-duplex dialogue learning , and full-duplex dialogue learning . Throughout all training stages, we standardize
+the data using a flattening operation , which allows us to unify the training
+methods and the model architecture across different modalities and tasks. Our
+approach offers a straightforward modeling technique and a promising research
+direction for developing efficient and natural end-to-end full-duplex spoken
+dialogue systems. Audio samples of dialogues generated by OmniFlatten can be
+found at this web site (https:// omniflatten .github.io/).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Wen Wang, Qian Chen, Chong Deng, Qinglin Zhang, OrangeLuyao&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 12&lt;/p&gt;</summary>
+    <published>2024-10-23T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2511.12884</id>
+    <title>[▲ 28] Agent READMEs: An Empirical Study of Context Files for Agentic Coding</title>
+    <updated>2025-11-17T00:00:00+00:00</updated>
+    <author>
+      <name>Kundjanasith Thonglek</name>
+    </author>
+    <link href="https://huggingface.co/papers/2511.12884"/>
+    <summary type="html">&lt;p&gt;A g e n t i c c o d i n g t o o l s r e c e i v e g o a l s w r i t t e n i n n a t u r a l l a n g u a g e a s i n p u t , b r e a k t h e m d o w n i n t o s p e c i f i c t a s k s , a n d w r i t e o r e x e c u t e t h e a c t u a l c o d e w i t h m i n i m a l h u m a n i n t e r v e n t i o n . C e n t r a l t o t h i s p r o c e s s a r e a g e n t c o n t e x t f i l e s ( " R E A D M E s f o r a g e n t s " ) t h a t p r o v i d e p e r s i s t e n t , p r o j e c t - l e v e l i n s t r u c t i o n s . I n t h i s p a p e r , w e c o n d u c t t h e f i r s t l a r g e - s c a l e e m p i r i c a l s t u d y o f 2 , 3 0 3 a g e n t c o n t e x t f i l e s f r o m 1 , 9 2 5 r e p o s i t o r i e s t o c h a r a c t e r i z e t h e i r s t r u c t u r e , m a i n t e n a n c e , a n d c o n t e n t . W e f i n d t h a t t h e s e f i l e s a r e n o t s t a t i c d o c u m e n t a t i o n b u t c o m p l e x , d i f f i c u l t - t o - r e a d a r t i f a c t s t h a t e v o l v e l i k e c o n f i g u r a t i o n c o d e , m a i n t a i n e d t h r o u g h f r e q u e n t , s m a l l a d d i t i o n s . O u r c o n t e n t a n a l y s i s o f 1 6 i n s t r u c t i o n t y p e s s h o w s t h a t d e v e l o p e r s p r i o r i t i z e f u n c t i o n a l c o n t e x t , s u c h a s b u i l d a n d r u n c o m m a n d s ( 6 2 . 3 % ) , i m p l e m e n t a t i o n d e t a i l s ( 6 9 . 9 % ) , a n d a r c h i t e c t u r e ( 6 7 . 7 % ) . W e a l s o i d e n t i f y a s i g n i f i c a n t g a p : n o n - f u n c t i o n a l r e q u i r e m e n t s l i k e s e c u r i t y ( 1 4 . 5 % ) a n d p e r f o r m a n c e ( 1 4 . 5 % ) a r e r a r e l y s p e c i f i e d . T h e s e f i n d i n g s i n d i c a t e t h a t w h i l e d e v e l o p e r s u s e c o n t e x t f i l e s t o m a k e a g e n t s f u n c t i o n a l , t h e y p r o v i d e f e w g u a r d r a i l s t o e n s u r e t h a t a g e n t - w r i t t e n c o d e i s s e c u r e o r p e r f o r m a n t , h i g h l i g h t i n g t h e n e e d f o r i m p r o v e d t o o l i n g a n d p r a c t i c e s .&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Kundjanasith Thonglek, Brittany Reid, Yutaro Kashiwa, Worawalan Chatlatanagulchai, hao-li&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 28&lt;/p&gt;</summary>
+    <published>2025-11-17T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2412.19437</id>
+    <title>[▲ 84] DeepSeek-V3 Technical Report</title>
+    <updated>2024-12-27T00:00:00+00:00</updated>
+    <author>
+      <name>Howe77</name>
+    </author>
+    <link href="https://huggingface.co/papers/2412.19437"/>
+    <summary type="html">&lt;p&gt;We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with
+671B total parameters with 37B activated for each token. To achieve efficient
+inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent
+Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated
+in DeepSeek-V2. Furthermore, DeepSeek-V3 pioneers an auxiliary-loss-free
+strategy for load balancing and sets a multi-token prediction training
+objective for stronger performance. We pre-train DeepSeek-V3 on 14.8 trillion
+diverse and high-quality tokens, followed by Supervised Fine-Tuning and Reinforcement Learning stages to fully harness its capabilities. Comprehensive
+evaluations reveal that DeepSeek-V3 outperforms other open-source models and
+achieves performance comparable to leading closed-source models. Despite its
+excellent performance, DeepSeek-V3 requires only 2.788M H800 GPU hours for its
+full training. In addition, its training process is remarkably stable.
+Throughout the entire training process, we did not experience any irrecoverable
+loss spikes or perform any rollbacks. The model checkpoints are available at
+https://github.com/deepseek-ai/DeepSeek-V3.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Howe77, jeff31415, Presidentlin, lewtun, BBQGOD, CyanicX, alielfilali01, wzc991222, atasoglu, kshitiz18, wonhosong, mikeluck&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 84&lt;/p&gt;</summary>
+    <published>2024-12-27T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2511.09554</id>
+    <title>[▲ 9] RF-DETR: Neural Architecture Search for Real-Time Detection Transformers</title>
+    <updated>2025-11-12T00:00:00+00:00</updated>
+    <author>
+      <name>prithivMLmods</name>
+    </author>
+    <link href="https://huggingface.co/papers/2511.09554"/>
+    <summary type="html">&lt;p&gt;Open-vocabulary detectors achieve impressive performance on COCO , but often fail to generalize to real-world datasets with out-of-distribution classes not typically found in their pre-training. Rather than simply fine-tuning a heavy-weight vision-language model (VLM) for new domains, we introduce RF-DETR, a light-weight specialist detection transformer that discovers accuracy-latency Pareto curves for any target dataset with weight-sharing neural architecture search ( NAS ). Our ap proach fine-tunes a pre-trained base network on a target dataset and evaluates thousands of network configurations with different accuracy-latency tradeoffs without re-training. Further, we revisit the "tunable knobs" for NAS to improve the transferability of DETRs to diverse target domains. Notably, RF-DETR significantly improves on prior state-of-the-art real-time methods on COCO and Roboflow100-VL . RF-DETR (nano) achieves 48.0 AP on COCO , beating D-FINE (nano) by 5.3 AP at similar latency, and RF-DETR (2x-large) outperforms GroundingDINO (tiny) by 1.2 AP on Roboflow100-VL while running 20x as fast. To the best of our knowledge, RF-DETR (2x-large) is the first real-time detector to surpass 60 AP on COCO . Our code is at https://github.com/roboflow/rf-detr&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; prithivMLmods, probicheaux, sikang99, KyleChen2024, not-lain, shaobaij, lefutonku, Bbbbbnnn, gray-ddot&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 9&lt;/p&gt;</summary>
+    <published>2025-11-12T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2512.04746</id>
+    <title>[▲ 14] SignRoundV2: Closing the Performance Gap in Extremely Low-Bit Post-Training Quantization for LLMs</title>
+    <updated>2025-12-04T00:00:00+00:00</updated>
+    <author>
+      <name>Haihao</name>
+    </author>
+    <link href="https://huggingface.co/papers/2512.04746"/>
+    <summary type="html">&lt;p&gt;Extreme low-bit quantization is critical for efficiently deploying Large Language Models (LLMs), yet it often leads to severe performance degradation at 2-bits and even 4-bits (e.g., MXFP4). We present SignRoundV2 , a post-training quantization framework that is highly effective even without mixed-precision . SignRoundV2 introduces (1) a fast sensitivity metric that combines gradient information with quantization-induced deviations to guide layer-wise bit allocation , and (2) a lightweight pre-tuning search for quantization scales to improve extremely low-bit quantization . These components allow SignRoundV2 to close the gap with full-precision models. Extensive experiments indicate that our method sustains competitive accuracy for LLMs, achieving production-grade performance with about 1 percent variance at 4-5 bits and strong results even at 2 bits. The implementation is available at https://github.com/intel/auto-round.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Haihao, Tommy930, wenhuach, Yi30, n1ck-guo, nicolasembleton, kye, CognitoDev, twhitworth, gn00029914, Kaytheist, yamatazen&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 14&lt;/p&gt;</summary>
+    <published>2025-12-04T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2410.05779</id>
+    <title>[▲ 39] LightRAG: Simple and Fast Retrieval-Augmented Generation</title>
+    <updated>2024-10-08T00:00:00+00:00</updated>
+    <author>
+      <name>Chao Huang</name>
+    </author>
+    <link href="https://huggingface.co/papers/2410.05779"/>
+    <summary type="html">&lt;p&gt;Retrieval-Augmented Generation ( RAG ) systems enhance large language models ( LLMs ) by integrating external knowledge sources , enabling more accurate and
+contextually relevant responses tailored to user needs. However, existing RAG systems have significant limitations, including reliance on flat data
+representations and inadequate contextual awareness, which can lead to
+f rag mented answers that fail to capture complex inter-dependencies. To address
+these challenges, we propose Light RAG , which incorporates graph structures into
+text indexing and retrieval processes. This innovative framework employs a dual-level retrieval system that enhances comprehensive information retrieval
+from both low-level and high-level knowledge discovery. Additionally, the
+integration of graph structures with vector representations facilitates
+efficient retrieval of related entities and their relationships, significantly
+improving response times while maintaining contextual relevance. This
+capability is further enhanced by an incremental update algorithm that ensures
+the timely integration of new data, allowing the system to remain effective and
+responsive in rapidly changing data environments. Extensive experimental
+validation demonstrates considerable improvements in retrieval accuracy and
+efficiency compared to existing approaches. We have made our Light RAG open-source and available at the link: https://github.com/HKUDS/Light RAG .&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Chao Huang, Tu Ao, Yanhua Yu, Lianghao Xia, Zirui Guo&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 39&lt;/p&gt;</summary>
+    <published>2024-10-08T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2510.14528</id>
+    <title>[▲ 124] PaddleOCR-VL: Boosting Multilingual Document Parsing via a 0.9B Ultra-Compact Vision-Language Model</title>
+    <updated>2025-10-16T00:00:00+00:00</updated>
+    <author>
+      <name>taesiri</name>
+    </author>
+    <link href="https://huggingface.co/papers/2510.14528"/>
+    <summary type="html">&lt;p&gt;In this report, we propose PaddleOCR-VL, a SOTA and resource-efficient model tailored for document parsing. Its core component is PaddleOCR-VL-0.9B, a compact yet powerful vision-language model ( VLM ) that integrates a NaViT-style dynamic resolution visual encoder with the ERNIE -4.5-0.3B language model to enable accurate element recognition . This innovative model efficiently supports 109 languages and excels in recognizing complex elements (e.g., text, tables, formulas, and charts), while maintaining minimal resource consumption. Through comprehensive evaluations on widely used public benchmarks and in-house benchmarks, PaddleOCR-VL achieves SOTA performance in both page-level document parsing and element-level recognition . It significantly outperforms existing solutions, exhibits strong competitiveness against top-tier VLM s, and delivers fast inference speeds. These strengths make it highly suitable for practical deployment in real-world scenarios. Code is available at https://github.com/PaddlePaddle/PaddleOCR .&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; taesiri, tiiktak, michaelowenliu, jzhang533, leonliuzx, coconutyang, Tingquan, We11man, lsyzz, Tommy930, Hongen1, xiaohei66&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 124&lt;/p&gt;</summary>
+    <published>2025-10-16T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2509.23809</id>
+    <title>[▲ 3] Tequila: Trapping-free Ternary Quantization for Large Language Models</title>
+    <updated>2025-09-28T00:00:00+00:00</updated>
+    <author>
+      <name>Zonghang Li</name>
+    </author>
+    <link href="https://huggingface.co/papers/2509.23809"/>
+    <summary type="html">&lt;p&gt;Quantization techniques are essential for the deployment of Large Language
+Models (LLMs) on edge devices. However, prevailing methods often rely on mixed-precision multiplication that lacks efficient hardware support, making it
+not feasible. Ternary weight quantization addresses this by constraining
+weights to {-1, 0, 1}, replacing expensive multiplications with
+hardware-efficient additions. However, such aggressive compression leads to
+significant accuracy degradation, even after costly quantization-aware training with massive data. We identify the core issue as deadzone trapping : a large
+number of weights are trapped at the deadzone boundary. This occurs because
+these weights receive only noisy, uninformative gradients, preventing stable
+escape from the deadzone and severely impeding model capacity and optimization.
+To address this issue, we propose Tequila, a trapping-free quantization
+optimization method that reactivates deadzone-trapped weights by repurposing
+them as dynamic biases . This allows the repurposed weights to provide a
+continuous signal in the forward pass and, critically, receive direct,
+meaningful gradient signals during backpropagation , thereby enhancing model
+capacity and optimization with nearly zero inference overhead . Extensive
+evaluations demonstrate that Tequila outperforms state-of-the-art (SOTA)
+ternary quantization methods across five benchmarks. Specifically, on the ARC
+benchmark, it achieves &amp;gt;4% accuracy gain over the SOTA baseline, nearly
+matching full-precision performance (within &amp;lt;1% gap) with a 3.0x inference
+speedup. Consequently, Tequila offers a highly practical and efficient
+implementation for the deployment of advanced LLMs in resource-constrained
+environments. The code is available at https://github.com/Tencent/AngelSlim.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Zonghang Li, Rui Cen, Decheng Wu, yghstill, HongHuang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 3&lt;/p&gt;</summary>
+    <published>2025-09-28T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.26951</id>
+    <title>[▲ 42] Turning the TIDE: Cross-Architecture Distillation for Diffusion Large Language Models</title>
+    <updated>2026-04-29T00:00:00+00:00</updated>
+    <author>
+      <name>N2048M</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.26951"/>
+    <summary type="html">&lt;p&gt;Diffusion large language models (dLLMs) offer parallel decoding and bidirectional context, but state-of-the-art dLLMs require billions of parameters for competitive performance. While existing distillation methods for dLLMs reduce inference steps within a single architecture, none address cross-architecture knowledge transfer , in which the teacher and student differ in architecture, attention mechanism, and tokenizer. We present TIDE, the first framework for cross-architecture dLLM distillation , comprising three modular components: (1) TIDAL , which jointly modulates distillation strength across training progress and diffusion timestep to account for the teacher's noise-dependent reliability ; (2) CompDemo , which enriches the teacher's context via complementary mask splitting to improve predictions under heavy masking; and (3) Reverse CALM , a cross-tokenizer objective that inverts chunk-level likelihood matching , yielding bounded gradients and dual-end noise filtering . Distilling 8B dense and 16B MoE teachers into a 0.6B student via two heterogeneous pipelines outperforms the baseline by an average of 1.53 points across eight benchmarks, yielding notable gains in code generation, where HumanEval scores reach 48.78 compared to 32.3 for the AR baseline.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; N2048M, Tommy930, sysuyy, meng0330, Niujunbo2002, jeepliu, yl2488, WABC, JingyeChen22, Bingzheng, Linmj, plafle&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 42&lt;/p&gt;</summary>
+    <published>2026-04-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2407.16741</id>
+    <title>[▲ 77] OpenDevin: An Open Platform for AI Software Developers as Generalist
+  Agents</title>
+    <updated>2024-07-23T00:00:00+00:00</updated>
+    <author>
+      <name>RTT1</name>
+    </author>
+    <link href="https://huggingface.co/papers/2407.16741"/>
+    <summary type="html">&lt;p&gt;Software is one of the most powerful tools that we humans have at our
+disposal; it allows a skilled programmer to interact with the world in complex
+and profound ways. At the same time, thanks to improvements in large language
+models (LLMs), there has also been a rapid development in AI agents that
+interact with and affect change in their surrounding environments. In this
+paper, we introduce OpenDevin , a platform for the development of powerful and
+flexible AI agents that interact with the world in similar ways to those of a
+human developer: by writing code, interacting with a command line, and browsing
+the web. We describe how the platform allows for the implementation of new
+agents, safe interaction with sandboxed environments for code execution ,
+coordination between multiple agents, and incorporation of evaluation
+benchmarks. Based on our currently incorporated benchmarks, we perform an
+evaluation of agents over 15 challenging tasks, including software engineering
+(e.g., SWE-Bench ) and web browsing (e.g., WebArena ), among others. Released
+under the permissive MIT license, OpenDevin is a community project spanning
+academia and industry with more than 1.3K contributions from over 160
+contributors and will improve going forward.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; RTT1, frankxu, yufansong, liboxuanhk, xingyaoww&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 77&lt;/p&gt;</summary>
+    <published>2024-07-23T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.24764</id>
+    <title>[▲ 115] World-R1: Reinforcing 3D Constraints for Text-to-Video Generation</title>
+    <updated>2026-04-27T00:00:00+00:00</updated>
+    <author>
+      <name>lhmd</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.24764"/>
+    <summary type="html">&lt;p&gt;Recent video foundation models demonstrate impressive visual synthesis but frequently suffer from geometric inconsistencies. While existing methods attempt to inject 3D priors via architectural modifications, they often incur high computational costs and limit scalability. We propose World-R1, a framework that aligns video generation with 3D constraints through reinforcement learning . To facilitate this alignment, we introduce a specialized pure text dataset tailored for world simulation . Utilizing Flow-GRPO , we optimize the model using feedback from pre-trained 3D foundation models and vision-language models to enforce structural coherence without altering the underlying architecture. We further employ a periodic decoupled training strategy to balance rigid geometric consistency with dynamic scene fluidity. Extensive evaluations reveal that our approach significantly enhances 3D consistency while preserving the original visual quality of the foundation model, effectively bridging the gap between video generation and scalable world simulation .&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; lhmd, Caesarhhh, consultantQ, BohanZ, zhang7777353, Yif29, uppi7, yanboding, yis77, hharryz, aladerran, Eric025&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 115&lt;/p&gt;</summary>
+    <published>2026-04-27T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2503.11576</id>
+    <title>[▲ 157] SmolDocling: An ultra-compact vision-language model for end-to-end
+  multi-modal document conversion</title>
+    <updated>2025-03-14T00:00:00+00:00</updated>
+    <author>
+      <name>andito</name>
+    </author>
+    <link href="https://huggingface.co/papers/2503.11576"/>
+    <summary type="html">&lt;p&gt;We introduce SmolDocling, an ultra-compact vision-language model targeting end-to-end document conversion . Our model comprehensively processes entire
+pages by generating DocTags , a new universal markup format that captures all page elements in their full context with location. Unlike existing approaches
+that rely on large foundational models , or ensemble solutions that rely on
+handcrafted pipelines of multiple specialized models , SmolDocling offers an
+end-to-end conversion for accurately capturing content, structure and spatial
+location of document elements in a 256M parameters vision-language model .
+SmolDocling exhibits robust performance in correctly reproducing document
+features such as code listings , tables , equations , charts , lists , and more
+across a diverse range of document types including business documents, academic
+papers, technical reports, patents, and forms -- significantly extending beyond
+the commonly observed focus on scientific papers. Additionally, we contribute
+novel publicly sourced datasets for charts , tables , equations , and code
+recognition. Experimental results demonstrate that SmolDocling competes with
+other Vision Language Models that are up to 27 times larger in size, while
+reducing computational requirements substantially. The model is currently
+available, datasets will be publicly available soon.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; andito, connorads, sroecker, raphaelmansuy, cansa, myb-valcar, T-representer, danschmidt88, eBlessings, SebastianBodza, w1nterB, hiranmai55, orrzohar, Chilangosta, dielz, ucyang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 157&lt;/p&gt;</summary>
+    <published>2025-03-14T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.28130</id>
+    <title>[▲ 6] MoCapAnything V2: End-to-End Motion Capture for Arbitrary Skeletons</title>
+    <updated>2026-04-30T00:00:00+00:00</updated>
+    <author>
+      <name>Weixia He</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.28130"/>
+    <summary type="html">&lt;p&gt;Recent methods for arbitrary-skeleton motion capture from monocular video follow a factorized pipeline, where a Video-to-Pose network predicts joint positions and an analytical inverse-kinematics (IK) stage recovers joint rotations . While effective, this design is inherently limited, since joint positions do not fully determine rotations and leave degrees of freedom such as bone-axis twist ambiguous, and the non-differentiable IK stage prevents the system from adapting to noisy predictions or optimizing for the final animation objective. In this work, we present the first fully end-to-end framework in which both Video-to-Pose and Pose-to-Rotation are learnable and jointly optimized. We observe that the ambiguity in pose-to-rotation mapping arises from missing coordinate system information : the same joint positions can correspond to different rotations under different rest pose s and local axis conventions. To resolve this, we introduce a reference pose-rotation pair from the target asset, which, together with the rest pose , not only anchors the mapping but also defines the underlying rotation coordinate system. This formulation turns rotation prediction into a well-constrained conditional problem and enables effective learning. In addition, our model predicts joint positions directly from video without relying on mesh intermediates, improving both robustness and efficiency. Both stages share a skeleton-aware Global-Local Graph-guided Multi-Head Attention (GL-GMHA) module for joint-level local reasoning and global coordination . Experiments on Truebones Zoo and Objaverse show that our method reduces rotation error from ~17 degrees to ~10 degrees, and to 6.54 degrees on unseen skeletons, while achieving ~20x faster inference than mesh-based pipelines. Project page: https://animotionlab.github.io/MoCapAnythingV2/&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Weixia He, Mingxi Xu, Dao Thien Phong, Zhengyu Wen, Kehong Gong&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 6&lt;/p&gt;</summary>
+    <published>2026-04-30T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2504.19413</id>
+    <title>[▲ 52] Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory</title>
+    <updated>2025-04-28T00:00:00+00:00</updated>
+    <author>
+      <name>Taranjeet Singh</name>
+    </author>
+    <link href="https://huggingface.co/papers/2504.19413"/>
+    <summary type="html">&lt;p&gt;Large Language Models (LLMs) have demonstrated remarkable prowess in
+generating contextually coherent responses, yet their fixed context windows
+pose fundamental challenges for maintaining consistency over prolonged
+multi-session dialogues. We introduce Mem0 , a scalable memory-centric
+architecture that addresses this issue by dynamically extracting,
+consolidating, and retrieving salient information from ongoing conversations.
+Building on this foundation, we further propose an enhanced variant that
+leverages graph-based memory representations to capture complex relational
+structures among conversational elements . Through comprehensive evaluations on LOCOMO benchmark , we systematically compare our approaches against six baseline
+categories: (i) established memory-augmented systems , (ii) retrieval-augmented
+generation (RAG) with varying chunk sizes and k-values, (iii) a full-context
+approach that processes the entire conversation history, (iv) an open-source memory solution , (v) a proprietary model system , and (vi) a dedicated memory
+management platform. Empirical results show that our methods consistently
+outperform all existing memory systems across four question categories: single-hop , temporal , multi-hop , and open-domain . Notably, Mem0 achieves 26%
+relative improvements in the LLM-as-a-Judge metric over OpenAI, while Mem0 with
+graph memory achieves around 2% higher overall score than the base
+configuration. Beyond accuracy gains, we also markedly reduce computational
+overhead compared to full-context method. In particular, Mem0 attains a 91%
+lower p95 latency and saves more than 90% token cost, offering a compelling
+balance between advanced reasoning capabilities and practical deployment
+constraints. Our findings highlight critical role of structured, persistent
+memory mechanisms for long-term conversational coherence, paving the way for
+more reliable and efficient LLM-driven AI agents.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Taranjeet Singh, Saket Aryan, Dev Khant, deshrajdry, prateekchhikara&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 52&lt;/p&gt;</summary>
+    <published>2025-04-28T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2509.22186</id>
+    <title>[▲ 160] MinerU2.5: A Decoupled Vision-Language Model for Efficient
+  High-Resolution Document Parsing</title>
+    <updated>2025-09-26T00:00:00+00:00</updated>
+    <author>
+      <name>ouyanglinke</name>
+    </author>
+    <link href="https://huggingface.co/papers/2509.22186"/>
+    <summary type="html">&lt;p&gt;We introduce MinerU2.5, a 1.2B-parameter document parsing vision-language
+model that achieves state-of-the-art recognition accuracy while maintaining
+exceptional computational efficiency. Our approach employs a coarse-to-fine , two-stage parsing strategy that decouples global layout analysis from local content recognition . In the first stage, the model performs efficient layout
+analysis on downsampled images to identify structural elements, circumventing
+the computational overhead of processing high-resolution inputs. In the second
+stage, guided by the global layout, it performs targeted content recognition on native-resolution crops extracted from the original image, preserving
+fine-grained details in dense text, complex formulas, and tables. To support
+this strategy, we developed a comprehensive data engine that generates diverse,
+large-scale training corpora for both pretraining and fine-tuning . Ultimately,
+MinerU2.5 demonstrates strong document parsing ability, achieving state-of-the-art performance on multiple benchmarks, surpassing both
+general-purpose and domain-specific models across various recognition tasks,
+while maintaining significantly lower computational overhead .&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; ouyanglinke, wanderkid, Chokoyo, starriver030515, Niujunbo2002&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 160&lt;/p&gt;</summary>
+    <published>2025-09-26T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2403.08299</id>
+    <title>[▲ 15] AutoDev: Automated AI-Driven Development</title>
+    <updated>2024-03-13T00:00:00+00:00</updated>
+    <author>
+      <name>Neel Sundaresan</name>
+    </author>
+    <link href="https://huggingface.co/papers/2403.08299"/>
+    <summary type="html">&lt;p&gt;The landscape of software development has witnessed a paradigm shift with the
+advent of AI-powered assistants, exemplified by GitHub Copilot. However,
+existing solutions are not leveraging all the potential capabilities available
+in an IDE such as building, testing, executing code, git operations, etc.
+Therefore, they are constrained by their limited capabilities, primarily
+focusing on suggesting code snippets and file manipulation within a chat-based
+interface. To fill this gap, we present AutoDev, a fully automated AI-driven
+software development framework, designed for autonomous planning and execution
+of intricate software engineering tasks. AutoDev enables users to define
+complex software engineering objectives, which are assigned to AutoDev's autonomous AI Agents to achieve. These AI agents can perform diverse operations
+on a codebase, including file editing, retrieval, build processes, execution,
+testing, and git operations. They also have access to files, compiler output,
+build and testing logs, static analysis tools, and more. This enables the AI
+Agents to execute tasks in a fully automated manner with a comprehensive
+understanding of the contextual information required. Furthermore, AutoDev
+establishes a secure development environment by confining all operations within Docker containers . This framework incorporates guardrails to ensure user
+privacy and file security, allowing users to define specific permitted or
+restricted commands and operations within AutoDev. In our evaluation, we tested
+AutoDev on the HumanEval dataset , obtaining promising results with 91.5% and
+87.8% of Pass@1 for code generation and test generation respectively,
+demonstrating its effectiveness in automating software engineering tasks while
+maintaining a secure and user-controlled development environment.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Neel Sundaresan, Roshanak Zilouchian Moghaddam, Jinu Jang, Anisha Agarwal, Michele Tufano&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 15&lt;/p&gt;</summary>
+    <published>2024-03-13T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.18394</id>
+    <title>[▲ 78] OpenGame: Open Agentic Coding for Games</title>
+    <updated>2026-04-20T00:00:00+00:00</updated>
+    <author>
+      <name>Jinyuan Hu</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.18394"/>
+    <summary type="html">&lt;p&gt;Game development sits at the intersection of creative design and intricate software engineering, demanding the joint orchestration of game engines , real-time loops , and tightly coupled state across many files. While Large Language Models (LLMs) and code agents now solve isolated programming tasks with ease, they consistently stumble when asked to produce a fully playable game from a high-level design, collapsing under cross-file inconsistencies , broken scene wiring , and logical incoherence . We bridge this gap with OpenGame, the first open-source agentic framework explicitly designed for end-to-end web game creation. At its core lies Game Skill , a reusable, evolving capability composed of a Template Skill that grows a library of project skeletons from experience and a Debug Skill that maintains a living protocol of verified fixes - together enabling the agent to scaffold stable architectures and systematically repair integration errors rather than patch isolated syntax bugs. Powering this framework is GameCoder-27B , a code LLM specialized for game engine mastery through a three-stage pipeline of continual pre-training , supervised fine-tuning , and execution-grounded reinforcement learning . Since verifying interactive playability is fundamentally harder than checking static code, we further introduce OpenGame-Bench , an evaluation pipeline that scores agentic game generation along Build Health , Visual Usability , and Intent Alignment via headless browser execution and VLM judging . Across 150 diverse game prompts, OpenGame establishes a new state-of-the-art. We hope OpenGame pushes code agents beyond discrete software engineering problems and toward building complex, interactive real-world applications. Our framework will be fully open-sourced.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Jinyuan Hu, Yilei Jiang, csuhan, KaituoFeng, Jimmyzheng-10&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 78&lt;/p&gt;</summary>
+    <published>2026-04-20T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.24763</id>
+    <title>[▲ 66] Tuna-2: Pixel Embeddings Beat Vision Encoders for Multimodal Understanding and Generation</title>
+    <updated>2026-04-27T00:00:00+00:00</updated>
+    <author>
+      <name>ShoufaChen</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.24763"/>
+    <summary type="html">&lt;p&gt;Unified multimodal models typically rely on pretrained vision encoders and use separate visual representations for understanding and generation, creating misalignment between the two tasks and preventing fully end-to-end optimization from raw pixels. We introduce Tuna-2, a native unified multimodal model that performs visual understanding and generation directly based on pixel embeddings . Tuna-2 drastically simplifies the model architecture by employing simple patch embedding layers to encode visual input, completely discarding the modular vision encoder designs such as the VAE or the representation encoder . Experiments show that Tuna-2 achieves state-of-the-art performance in multimodal benchmarks, demonstrating that unified pixel-space modelling can fully compete with latent-space approaches for high-quality image generation. Moreover, while the encoder-based variant converges faster in early pretraining, Tuna-2's encoder-free design achieves stronger multimodal understanding at scale, particularly on tasks requiring fine-grained visual perception . These results show that pretrained vision encoders are not necessary for multimodal modelling, and end-to-end pixel-space learning offers a scalable path toward stronger visual representations for both generation and perception.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; ShoufaChen, wren93, sikang99, jianzongwu, Tommy930, yushaohan, Con6924, kye, youyou321, SimonLi123456, franciszzj, fangzx&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 66&lt;/p&gt;</summary>
+    <published>2026-04-27T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.28190</id>
+    <title>[▲ 14] Representation Fréchet Loss for Visual Generation</title>
+    <updated>2026-04-30T00:00:00+00:00</updated>
+    <author>
+      <name>Yue Wang</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.28190"/>
+    <summary type="html">&lt;p&gt;We show that Fréchet Distance (FD), long considered impractical as a training objective, can in fact be effectively optimized in the representation space . Our idea is simple: decouple the population size for FD estimation (e.g., 50k) from the batch size for gradient computation (e.g., 1024). We term this approach FD-loss . Optimizing FD-loss reveals several surprising findings. First, post-training a base generator with FD-loss in different representation space s consistently improves visual quality. Under the Inception feature space , a one-step generator achieves0.72 FID on ImageNet 256x256. Second, the same FD-loss repurposes multi-step generators into strong one-step generators without teacher distillation, adversarial training or per-sample targets. Third, FID can misrank visual quality: modern representations can yield better samples despite worse Inception FID . This motivates FDr^k, a multi-representation metric. We hope this work will encourage further exploration of distributional distances in diverse representation space s as both training objectives and evaluation metrics for generative models.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yue Wang, Yonglong Tian, Xuan Ju, Zhengyang Geng, Jiawei Yang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 14&lt;/p&gt;</summary>
+    <published>2026-04-30T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2309.06180</id>
+    <title>[▲ 54] Efficient Memory Management for Large Language Model Serving with
+  PagedAttention</title>
+    <updated>2023-09-12T00:00:00+00:00</updated>
+    <author>
+      <name>ProfJoeyG</name>
+    </author>
+    <link href="https://huggingface.co/papers/2309.06180"/>
+    <summary type="html">&lt;p&gt;High throughput serving of large language models (LLMs) requires batching
+sufficiently many requests at a time. However, existing systems struggle
+because the key-value cache ( KV cache ) memory for each request is huge and
+grows and shrinks dynamically. When managed inefficiently, this memory can be
+significantly wasted by fragmentation and redundant duplication, limiting the
+batch size. To address this problem, we propose PagedAttention , an attention
+algorithm inspired by the classical virtual memory and paging techniques in
+operating systems. On top of it, we build vLLM , an LLM serving system that
+achieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV
+cache within and across requests to further reduce memory usage. Our
+evaluations show that vLLM improves the throughput of popular LLMs by
+2-4times with the same level of latency compared to the state-of-the-art
+systems, such as FasterTransformer and Orca . The improvement is more pronounced
+with longer sequences, larger models, and more complex decoding algorithms. vLLM 's source code is publicly available at
+https://github.com/ vllm -project/ vllm&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; ProfJoeyG, comaniac, ying1123, zhuohan123, wskwon&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 54&lt;/p&gt;</summary>
+    <published>2023-09-12T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2510.12323</id>
+    <title>[▲ 81] RAG-Anything: All-in-One RAG Framework</title>
+    <updated>2025-10-14T00:00:00+00:00</updated>
+    <author>
+      <name>Rbin</name>
+    </author>
+    <link href="https://huggingface.co/papers/2510.12323"/>
+    <summary type="html">&lt;p&gt;Retrieval-Augmented Generation ( RAG ) has emerged as a fundamental paradigm
+for expanding Large Language Models beyond their static training limitations.
+However, a critical misalignment exists between current RAG capabilities and
+real-world information environments. Modern knowledge repositories are
+inherently multimodal , containing rich combinations of textual content , visual
+elements, structured tables , and mathematical expressions . Yet existing RAG frameworks are limited to textual content , creating fundamental gaps when
+processing multimodal documents. We present RAG -Anything, a unified framework
+that enables comprehensive knowledge retrieval across all modalities. Our
+approach reconceptualizes multimodal content as interconnected knowledge
+entities rather than isolated data types. The framework introduces dual-graph
+construction to capture both cross-modal relationships and textual semantics
+within a unified representation. We develop cross-modal hybrid retrieval that
+combines structural knowledge navigation with semantic matching . This enables
+effective reasoning over heterogeneous content where relevant evidence spans
+multiple modalities. RAG -Anything demonstrates superior performance on
+challenging multimodal benchmarks , achieving significant improvements over
+state-of-the-art methods. Performance gains become particularly pronounced on long documents where traditional approaches fail. Our framework establishes a
+new paradigm for multimodal knowledge access, eliminating the architectural
+f rag mentation that constrains current systems. Our framework is open-sourced
+at: https://github.com/HKUDS/ RAG -Anything.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Rbin, sikang99, wongyukim, malkesh2911, lawrence-godfrey, MefhigosetH, Thessyrain, wvanhuffel, Rohitdk88, mikinyaa, CHONGYOEYAT, kkl4, d-ream&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 81&lt;/p&gt;</summary>
+    <published>2025-10-14T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2310.10688</id>
+    <title>[▲ 28] A decoder-only foundation model for time-series forecasting</title>
+    <updated>2023-10-14T00:00:00+00:00</updated>
+    <author>
+      <name>Yichen Zhou</name>
+    </author>
+    <link href="https://huggingface.co/papers/2310.10688"/>
+    <summary type="html">&lt;p&gt;Motivated by recent advances in large language models for Natural Language
+Processing (NLP), we design a time-series foundation model for forecasting whose out-of-the-box zero-shot performance on a variety of public datasets
+comes close to the accuracy of state-of-the-art supervised forecasting models
+for each individual dataset. Our model is based on pretraining a patched-decoder style attention model on a large time-series corpus , and can
+work well across different forecasting history lengths, prediction lengths and
+temporal granularities.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yichen Zhou, Rajat Sen, Weihao Kong, Abhimanyu Das&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 28&lt;/p&gt;</summary>
+    <published>2023-10-14T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.14141</id>
+    <title>[▲ 19] Geometric Context Transformer for Streaming 3D Reconstruction</title>
+    <updated>2026-04-15T00:00:00+00:00</updated>
+    <author>
+      <name>Chroma111</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.14141"/>
+    <summary type="html">&lt;p&gt;Streaming 3D reconstruction aims to recover 3D information, such as camera poses and point clouds, from a video stream, which necessitates geometric accuracy, temporal
+  consistency, and computational efficiency. Motivated by the principles of Simultaneous Localization and Mapping (SLAM), we introduce LingBot-Map, a feed-forward 3D foundation
+  model for reconstructing scenes from streaming data, built upon a geometric context transformer (GCT) architecture. A defining aspect of LingBot-Map lies in its carefully
+  designed attention mechanism , which integrates an anchor context , a pose-reference window , and a trajectory memory to address coordinate grounding , dense geometric cues , and long-range drift correction , respectively. This design keeps the streaming state compact while retaining rich geometric context, enabling stable efficient inference at around
+  20 FPS on 518 x 378 resolution inputs over long sequences exceeding 10,000 frames. Extensive evaluations across a variety of benchmarks demonstrate that our approach
+  achieves superior performance compared to both existing streaming and iterative optimization-based approaches.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Chroma111, AdinaY, implus, justimyhxu, johndpope, JeevanBiju, vonexel, shaobaij, rosselot, plimx, MMJBDS, tarek199147&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 19&lt;/p&gt;</summary>
+    <published>2026-04-15T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2508.02739</id>
+    <title>[▲ 29] Kronos: A Foundation Model for the Language of Financial Markets</title>
+    <updated>2025-08-02T00:00:00+00:00</updated>
+    <author>
+      <name>Wei Xu</name>
+    </author>
+    <link href="https://huggingface.co/papers/2508.02739"/>
+    <summary type="html">&lt;p&gt;The success of large-scale pre-training paradigm, exemplified by Large
+Language Models (LLMs), has inspired the development of Time Series Foundation
+Models (TSFMs). However, their application to financial candlestick (K-line)
+data remains limited, often underperforming non-pre-trained architectures.
+Moreover, existing TSFMs often overlook crucial downstream tasks such as volatility prediction and synthetic data generation . To address these
+limitations, we propose Kronos, a unified, scalable pre-training framework
+tailored to financial K-line modeling. Kronos introduces a specialized
+tokenizer that discretizes continuous market information into token sequences ,
+preserving both price dynamics and trade activity patterns . We pre-train Kronos
+using an autoregressive objective on a massive, multi-market corpus of over 12
+billion K-line records from 45 global exchanges, enabling it to learn nuanced
+temporal and cross-asset representations. Kronos excels in a zero-shot setting across a diverse set of financial tasks. On benchmark datasets, Kronos boosts price series forecasting RankIC by 93% over the leading TSFM and 87% over the
+best non-pre-trained baseline. It also achieves a 9% lower MAE in volatility
+forecasting and a 22% improvement in generative fidelity for synthetic K-line
+sequences. These results establish Kronos as a robust, versatile foundation
+model for end-to-end financial time series analysis. Our pre-trained model is
+publicly available at https://github.com/shiyu-coder/Kronos.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Wei Xu, Bohan Zhao, Shuo Chen, Zongliang Fu, Yu Shi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 29&lt;/p&gt;</summary>
+    <published>2025-08-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2604.17091</id>
+    <title>[▲ 15] GenericAgent: A Token-Efficient Self-Evolving LLM Agent via Contextual Information Density Maximization (V1.0)</title>
+    <updated>2026-04-18T00:00:00+00:00</updated>
+    <author>
+      <name>liangjiaqing</name>
+    </author>
+    <link href="https://huggingface.co/papers/2604.17091"/>
+    <summary type="html">&lt;p&gt;Long-horizon large language model (LLM) agents are fundamentally limited by context. As interactions become longer, tool descriptions, retrieved memories, and raw environmental feedback accumulate and push out the information needed for decision-making. At the same time, useful experience gained from tasks is often lost across episodes. We argue that long-horizon performance is determined not by context length , but by how much decision-relevant information is maintained within a finite context budget. We present GenericAgent (GA), a general-purpose, self-evolving LLM agent system built around a single principle: context information density maximization . GA implements this through four closely connected components: a minimal atomic tool set that keeps the interface simple, a hierarchical on-demand memory that only shows a small high-level view by default, a self-evolution mechanism that turns verified past trajectories into reusable SOPs and executable code, and a context truncation and compression layer that maintains information density during long executions. Across task completion, tool use efficiency, memory effectiveness, self-evolution, and web browsing, GA consistently outperforms leading agent systems while using significantly fewer tokens and interactions, and it continues to evolve over time. Project: https://github.com/lsdefine/GenericAgent&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; liangjiaqing, JinyiHan, hanry89, Ann1874, Viviqweasdzxc, Tommy930, supermomo668, areebamin, panikov, surtleo, cfahlgren1, HPHB&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 15&lt;/p&gt;</summary>
+    <published>2026-04-18T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2508.19205</id>
+    <title>[▲ 168] VibeVoice Technical Report</title>
+    <updated>2025-08-26T00:00:00+00:00</updated>
+    <author>
+      <name>unilm</name>
+    </author>
+    <link href="https://huggingface.co/papers/2508.19205"/>
+    <summary type="html">&lt;p&gt;This report presents VibeVoice, a novel model designed to synthesize long-form speech with multiple speakers by employing next-token diffusion ,
+which is a unified method for modeling continuous data by autoregressively
+generating latent vectors via diffusion. To enable this, we introduce a novel continuous speech tokenizer that, when compared to the popular Encodec model,
+improves data compression by 80 times while maintaining comparable performance.
+The tokenizer effectively preserves audio fidelity while significantly boosting computational efficiency for processing long sequences. Thus, VibeVoice can
+synthesize long-form speech for up to 90 minutes (in a 64K context window
+length) with a maximum of 4 speakers, capturing the authentic conversational
+``vibe'' and surpassing open-source and proprietary dialogue models .&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; unilm, TTTT-TTTT, hululuhu, zzliang, stonewh1, Rsy24, ytz20, addf400, Denielcarter374, Khalilhau, lingxue07, PeterDvojakovic, YaoTang23, JiayuDing, Khi, WeijiangXU&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 168&lt;/p&gt;</summary>
+    <published>2025-08-26T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/papers/2412.20138</id>
+    <title>[▲ 55] TradingAgents: Multi-Agents LLM Financial Trading Framework</title>
+    <updated>2024-12-28T00:00:00+00:00</updated>
+    <author>
+      <name>Wei Wang</name>
+    </author>
+    <link href="https://huggingface.co/papers/2412.20138"/>
+    <summary type="html">&lt;p&gt;Significant progress has been made in automated problem-solving using
+societies of agents powered by large language models ( LLM s). In finance,
+efforts have largely focused on single-agent systems handling specific tasks or
+multi-agent frameworks independently gathering data. However, the multi-agent
+systems' potential to replicate real-world trading firms' collaborative
+dynamics remains underexplored. TradingAgents proposes a novel stock trading
+framework inspired by trading firms, featuring LLM -powered agents in
+specialized roles such as fundamental analysts , sentiment analysts , technical
+analysts, and traders with varied risk profiles. The framework includes Bull
+and Bear researcher agents assessing market conditions, a risk management team
+monitoring exposure, and traders synthesizing insights from debates and
+historical data to make informed decisions. By simulating a dynamic,
+collaborative trading environment, this framework aims to improve trading
+performance. Detailed architecture and extensive experiments reveal its
+superiority over baseline models, with notable improvements in cumulative
+returns, Sharpe ratio , and maximum drawdown , highlighting the potential of
+multi-agent LLM frameworks in financial trading. TradingAgents is available at
+https://github.com/TauricResearch/TradingAgents.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Wei Wang, Di Luo, Edward Sun, Yijia Xiao&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Upvotes:&lt;/strong&gt; 55&lt;/p&gt;</summary>
+    <published>2024-12-28T00:00:00+00:00</published>
+  </entry>
+</feed>
